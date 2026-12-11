@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-10T04:03:55.694098",
+  "last_updated": "2026-12-11T06:32:52.386039",
   "mode": "paper",
   "action_required": false,
   "benchmark": {
     "symbol": "SPY",
     "system_ytd": 0.0,
-    "benchmark_ytd": -4.19
+    "benchmark_ytd": -7.0
   },
   "risk": {
     "max_position_pct": 8.0,
@@ -99,28 +99,29 @@
   "alerts": [
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:46.821742",
+      "generated_at": "2026-12-11T06:32:40.472725",
       "mode": "paper",
       "ticker": "VTI",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 49,
+      "conviction": 47,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 42.23,
-        "value": 45.09,
+        "trend_momentum": 22.35,
+        "value": 46.69,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 69.34,
+        "volatility_liquidity": 73.21,
         "agreeing": [
           "volatility_liquidity"
         ],
         "conflicting": [
+          "trend_momentum",
           "regime"
         ]
       },
@@ -130,7 +131,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.9953
+        "liquidity": 1.0
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -151,33 +152,34 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:47.692728",
+      "generated_at": "2026-12-11T06:32:41.153801",
       "mode": "paper",
       "ticker": "VOO",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 49,
+      "conviction": 47,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 42.21,
-        "value": 43.78,
+        "trend_momentum": 22.35,
+        "value": 45.39,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 72.91,
+        "volatility_liquidity": 74.03,
         "agreeing": [
           "volatility_liquidity"
         ],
         "conflicting": [
+          "trend_momentum",
           "regime"
         ]
       },
@@ -208,32 +210,33 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:48.218837",
+      "generated_at": "2026-12-11T06:32:41.945724",
       "mode": "paper",
       "ticker": "QQQ",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 46,
+      "conviction": 47,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 41.69,
-        "value": 38.81,
+        "trend_momentum": 42.1,
+        "value": 40.71,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 57.37,
-        "agreeing": [],
+        "volatility_liquidity": 60.79,
+        "agreeing": [
+          "volatility_liquidity"
+        ],
         "conflicting": [
-          "value",
           "regime"
         ]
       },
@@ -243,7 +246,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.9098
+        "liquidity": 0.9342
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -264,31 +267,30 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:48.767627",
+      "generated_at": "2026-12-11T06:32:42.804090",
       "mode": "paper",
       "ticker": "SCHD",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 60,
+      "conviction": 53,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 93.01,
-        "value": 52.69,
+        "trend_momentum": 46.77,
+        "value": 53.68,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 72.76,
+        "volatility_liquidity": 76.52,
         "agreeing": [
-          "trend_momentum",
           "volatility_liquidity"
         ],
         "conflicting": [
@@ -322,31 +324,32 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:49.331141",
+      "generated_at": "2026-12-11T06:32:43.485283",
       "mode": "paper",
       "ticker": "SMH",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 42,
+      "conviction": 40,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 46.29,
-        "value": 41.27,
+        "trend_momentum": 47.19,
+        "value": 33.44,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 22.27,
+        "volatility_liquidity": 24.7,
         "agreeing": [],
         "conflicting": [
+          "value",
           "regime",
           "volatility_liquidity"
         ]
@@ -357,7 +360,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.6591
+        "liquidity": 0.6764
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -378,12 +381,12 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:49.841133",
+      "generated_at": "2026-12-11T06:32:44.142608",
       "mode": "paper",
       "ticker": "XLE",
       "sleeve": "core",
@@ -395,12 +398,12 @@
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 68.0,
-        "value": 64.92,
+        "trend_momentum": 68.23,
+        "value": 65.43,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 66.89,
+        "volatility_liquidity": 70.39,
         "agreeing": [
           "trend_momentum",
           "value",
@@ -416,7 +419,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.9778
+        "liquidity": 1.0
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -437,31 +440,30 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:50.416546",
+      "generated_at": "2026-12-11T06:32:44.933456",
       "mode": "paper",
       "ticker": "XLV",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 47,
+      "conviction": 44,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 71.61,
-        "value": 24.17,
+        "trend_momentum": 45.25,
+        "value": 25.5,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 67.9,
+        "volatility_liquidity": 67.1,
         "agreeing": [
-          "trend_momentum",
           "volatility_liquidity"
         ],
         "conflicting": [
@@ -475,7 +477,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.985
+        "liquidity": 0.9793
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -496,29 +498,29 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:50.964487",
+      "generated_at": "2026-12-11T06:32:45.499844",
       "mode": "paper",
       "ticker": "NVDA",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 48,
+      "conviction": 49,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 18.3,
-        "value": 60.91,
+        "trend_momentum": 18.95,
+        "value": 62.81,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 15.43,
+        "volatility_liquidity": 14.82,
         "agreeing": [
           "value",
           "quality"
@@ -535,7 +537,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.6102
+        "liquidity": 0.6059
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -556,34 +558,35 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:51.574482",
+      "generated_at": "2026-12-11T06:32:46.093075",
       "mode": "paper",
       "ticker": "TSM",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 56,
+      "conviction": 54,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 46.41,
-        "value": 64.66,
+        "trend_momentum": 26.94,
+        "value": 66.17,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 30.77,
+        "volatility_liquidity": 36.27,
         "agreeing": [
           "value",
           "quality"
         ],
         "conflicting": [
+          "trend_momentum",
           "regime",
           "volatility_liquidity"
         ]
@@ -594,7 +597,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7198
+        "liquidity": 0.7591
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -615,37 +618,36 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:52.227093",
+      "generated_at": "2026-12-11T06:32:46.917138",
       "mode": "paper",
       "ticker": "AVGO",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 36,
+      "conviction": 39,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 16.46,
-        "value": 11.43,
+        "trend_momentum": 16.84,
+        "value": 15.62,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 38.34,
+        "volatility_liquidity": 48.82,
         "agreeing": [
           "quality"
         ],
         "conflicting": [
           "trend_momentum",
           "value",
-          "regime",
-          "volatility_liquidity"
+          "regime"
         ]
       },
       "confidence_drivers": {
@@ -654,7 +656,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7739
+        "liquidity": 0.8487
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -675,29 +677,29 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:52.843603",
+      "generated_at": "2026-12-11T06:32:47.534844",
       "mode": "paper",
       "ticker": "QCOM",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 47,
+      "conviction": 48,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 20.03,
-        "value": 55.28,
+        "trend_momentum": 19.68,
+        "value": 57.92,
         "quality": 60.92,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 33.6,
+        "volatility_liquidity": 34.63,
         "agreeing": [
           "quality"
         ],
@@ -713,7 +715,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.74
+        "liquidity": 0.7474
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -734,12 +736,12 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:53.451753",
+      "generated_at": "2026-12-11T06:32:48.137082",
       "mode": "paper",
       "ticker": "AMGN",
       "sleeve": "core",
@@ -752,11 +754,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 96.0,
-        "value": 36.89,
+        "value": 37.45,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 61.88,
+        "volatility_liquidity": 64.18,
         "agreeing": [
           "trend_momentum",
           "quality",
@@ -773,7 +775,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.942
+        "liquidity": 0.9584
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -794,12 +796,12 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:54.054872",
+      "generated_at": "2026-12-11T06:32:48.834619",
       "mode": "paper",
       "ticker": "CVX",
       "sleeve": "core",
@@ -811,12 +813,12 @@
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 69.24,
-        "value": 67.55,
-        "quality": 53.65,
+        "trend_momentum": 68.96,
+        "value": 67.88,
+        "quality": 53.5,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 67.86,
+        "volatility_liquidity": 70.84,
         "agreeing": [
           "trend_momentum",
           "value",
@@ -832,7 +834,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.9847
+        "liquidity": 1.0
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -853,34 +855,33 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:54.593083",
+      "generated_at": "2026-12-11T06:32:49.636360",
       "mode": "paper",
       "ticker": "NOK",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 41,
+      "conviction": 43,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
-        "trend_momentum": 46.7,
-        "value": 25.86,
+        "trend_momentum": 47.14,
+        "value": 28.23,
         "quality": 54.53,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 39.41,
+        "volatility_liquidity": 43.41,
         "agreeing": [],
         "conflicting": [
           "value",
-          "regime",
-          "volatility_liquidity"
+          "regime"
         ]
       },
       "confidence_drivers": {
@@ -889,7 +890,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7815
+        "liquidity": 0.8101
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -910,12 +911,12 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:55.146861",
+      "generated_at": "2026-12-11T06:32:50.710889",
       "mode": "paper",
       "ticker": "ASTS",
       "sleeve": "core",
@@ -932,7 +933,7 @@
         "quality": 14.21,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 12.25,
+        "volatility_liquidity": 11.94,
         "agreeing": [],
         "conflicting": [
           "trend_momentum",
@@ -947,7 +948,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.5875
+        "liquidity": 0.5853
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -968,18 +969,18 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-10T04:03:55.687384",
+      "generated_at": "2026-12-11T06:32:51.897028",
       "mode": "paper",
       "ticker": "COIN",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": true,
-      "conviction": 34,
+      "conviction": 33,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
@@ -990,7 +991,7 @@
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 34.26,
+        "volatility_liquidity": 24.65,
         "agreeing": [
           "quality"
         ],
@@ -1007,7 +1008,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7447
+        "liquidity": 0.6761
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -1028,7 +1029,7 @@
       ],
       "not_advice": true,
       "system_ytd_pct": 0.0,
-      "benchmark_ytd_pct": -4.19,
+      "benchmark_ytd_pct": -7.0,
       "benchmark_symbol": "SPY"
     }
   ],
