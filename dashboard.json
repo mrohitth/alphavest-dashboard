@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-15T10:45:56.375066",
+  "last_updated": "2026-12-16T06:30:15.084278",
   "mode": "paper",
   "action_required": false,
   "benchmark": {
@@ -99,7 +99,7 @@
   "alerts": [
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:48.605397",
+      "generated_at": "2026-12-16T06:29:58.507959",
       "mode": "paper",
       "ticker": "VTI",
       "sleeve": "core",
@@ -112,7 +112,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 22.34,
-        "value": 47.14,
+        "value": 47.8,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
@@ -157,7 +157,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:49.403627",
+      "generated_at": "2026-12-16T06:29:59.038525",
       "mode": "paper",
       "ticker": "VOO",
       "sleeve": "core",
@@ -170,11 +170,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 22.38,
-        "value": 45.87,
+        "value": 46.54,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 72.13,
+        "volatility_liquidity": 72.17,
         "agreeing": [
           "volatility_liquidity"
         ],
@@ -215,24 +215,24 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:49.890246",
+      "generated_at": "2026-12-16T06:29:59.492817",
       "mode": "paper",
       "ticker": "QQQ",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 46,
+      "conviction": 47,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 42.26,
-        "value": 40.78,
+        "value": 41.26,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 57.61,
+        "volatility_liquidity": 57.82,
         "agreeing": [],
         "conflicting": [
           "regime"
@@ -244,7 +244,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.9115
+        "liquidity": 0.913
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -270,24 +270,24 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:50.326843",
+      "generated_at": "2026-12-16T06:29:59.903857",
       "mode": "paper",
       "ticker": "SCHD",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 54,
+      "conviction": 55,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 46.74,
-        "value": 54.76,
+        "value": 55.55,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 81.02,
+        "volatility_liquidity": 81.09,
         "agreeing": [
           "volatility_liquidity"
         ],
@@ -327,24 +327,24 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:50.819747",
+      "generated_at": "2026-12-16T06:30:00.345002",
       "mode": "paper",
       "ticker": "SMH",
       "sleeve": "core",
       "alert_type": "WATCH",
       "speculative": false,
-      "conviction": 44,
+      "conviction": 45,
       "confidence_pct": null,
       "confidence_band": null,
       "suggested_size_pct": null,
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 47.58,
-        "value": 44.03,
+        "value": 44.73,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 29.87,
+        "volatility_liquidity": 29.97,
         "agreeing": [],
         "conflicting": [
           "regime",
@@ -357,7 +357,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7134
+        "liquidity": 0.7141
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -383,7 +383,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:51.319771",
+      "generated_at": "2026-12-16T06:30:02.325602",
       "mode": "paper",
       "ticker": "XLE",
       "sleeve": "core",
@@ -396,7 +396,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 29.36,
-        "value": 67.16,
+        "value": 67.8,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
@@ -442,7 +442,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:51.816056",
+      "generated_at": "2026-12-16T06:30:05.263922",
       "mode": "paper",
       "ticker": "XLV",
       "sleeve": "core",
@@ -455,7 +455,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 44.93,
-        "value": 25.91,
+        "value": 26.74,
         "quality": 50.0,
         "sentiment": 50.0,
         "regime": "off",
@@ -500,7 +500,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:52.244355",
+      "generated_at": "2026-12-16T06:30:06.748827",
       "mode": "paper",
       "ticker": "NVDA",
       "sleeve": "core",
@@ -513,11 +513,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 18.65,
-        "value": 63.31,
+        "value": 64.57,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 15.03,
+        "volatility_liquidity": 15.11,
         "agreeing": [
           "value",
           "quality"
@@ -534,7 +534,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.6074
+        "liquidity": 0.6079
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -560,7 +560,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:52.851252",
+      "generated_at": "2026-12-16T06:30:08.251599",
       "mode": "paper",
       "ticker": "TSM",
       "sleeve": "core",
@@ -573,11 +573,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 27.52,
-        "value": 66.27,
+        "value": 66.79,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 30.09,
+        "volatility_liquidity": 30.12,
         "agreeing": [
           "value",
           "quality"
@@ -594,7 +594,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7149
+        "liquidity": 0.7151
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -620,7 +620,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:53.329469",
+      "generated_at": "2026-12-16T06:30:09.606117",
       "mode": "paper",
       "ticker": "AVGO",
       "sleeve": "core",
@@ -633,11 +633,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 65.43,
-        "value": 15.59,
+        "value": 15.32,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 38.3,
+        "volatility_liquidity": 38.34,
         "agreeing": [
           "trend_momentum",
           "quality"
@@ -654,7 +654,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.7736
+        "liquidity": 0.7739
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -680,7 +680,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:53.810728",
+      "generated_at": "2026-12-16T06:30:10.524497",
       "mode": "paper",
       "ticker": "QCOM",
       "sleeve": "core",
@@ -693,11 +693,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 19.65,
-        "value": 58.54,
+        "value": 59.16,
         "quality": 60.92,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 35.01,
+        "volatility_liquidity": 35.02,
         "agreeing": [
           "quality"
         ],
@@ -739,7 +739,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:54.252045",
+      "generated_at": "2026-12-16T06:30:11.786560",
       "mode": "paper",
       "ticker": "AMGN",
       "sleeve": "core",
@@ -752,7 +752,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 75.91,
-        "value": 37.67,
+        "value": 38.94,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
@@ -799,7 +799,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:54.829444",
+      "generated_at": "2026-12-16T06:30:13.015327",
       "mode": "paper",
       "ticker": "CVX",
       "sleeve": "core",
@@ -812,7 +812,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 46.0,
-        "value": 69.58,
+        "value": 70.28,
         "quality": 53.5,
         "sentiment": 50.0,
         "regime": "off",
@@ -857,7 +857,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:55.454670",
+      "generated_at": "2026-12-16T06:30:13.621198",
       "mode": "paper",
       "ticker": "NOK",
       "sleeve": "core",
@@ -870,11 +870,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 45.74,
-        "value": 28.51,
+        "value": 28.73,
         "quality": 54.53,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 40.4,
+        "volatility_liquidity": 40.41,
         "agreeing": [],
         "conflicting": [
           "value",
@@ -913,7 +913,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:55.905562",
+      "generated_at": "2026-12-16T06:30:14.481346",
       "mode": "paper",
       "ticker": "ASTS",
       "sleeve": "core",
@@ -930,7 +930,7 @@
         "quality": 14.21,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 12.46,
+        "volatility_liquidity": 12.48,
         "agreeing": [],
         "conflicting": [
           "trend_momentum",
@@ -945,7 +945,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.589
+        "liquidity": 0.5891
       },
       "historical_base": {
         "analogous_cases": 0,
@@ -971,7 +971,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-15T10:45:56.367920",
+      "generated_at": "2026-12-16T06:30:15.075637",
       "mode": "paper",
       "ticker": "COIN",
       "sleeve": "core",
@@ -984,11 +984,11 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 30.0,
-        "value": 0.0,
+        "value": 0.01,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "off",
-        "volatility_liquidity": 21.37,
+        "volatility_liquidity": 21.45,
         "agreeing": [
           "quality"
         ],
@@ -1005,7 +1005,7 @@
         "event_risk": "none",
         "freshness": 1.0,
         "robustness": 1.0,
-        "liquidity": 0.6526
+        "liquidity": 0.6532
       },
       "historical_base": {
         "analogous_cases": 0,
