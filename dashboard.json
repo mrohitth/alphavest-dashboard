@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-30T23:51:06.813181",
+  "last_updated": "2026-12-31T01:18:00.322011",
   "mode": "paper",
   "action_required": false,
   "benchmark": {
@@ -99,7 +99,7 @@
   "alerts": [
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:51.545471",
+      "generated_at": "2026-12-31T01:17:47.519503",
       "mode": "paper",
       "ticker": "VTI",
       "sleeve": "core",
@@ -155,7 +155,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:52.292686",
+      "generated_at": "2026-12-31T01:17:48.335789",
       "mode": "paper",
       "ticker": "VOO",
       "sleeve": "core",
@@ -211,7 +211,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:54.317693",
+      "generated_at": "2026-12-31T01:17:49.283049",
       "mode": "paper",
       "ticker": "QQQ",
       "sleeve": "core",
@@ -269,7 +269,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:55.240608",
+      "generated_at": "2026-12-31T01:17:50.208858",
       "mode": "paper",
       "ticker": "SCHD",
       "sleeve": "core",
@@ -325,7 +325,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:56.058564",
+      "generated_at": "2026-12-31T01:17:50.952270",
       "mode": "paper",
       "ticker": "SMH",
       "sleeve": "core",
@@ -381,7 +381,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:56.922942",
+      "generated_at": "2026-12-31T01:17:51.785740",
       "mode": "paper",
       "ticker": "XLE",
       "sleeve": "core",
@@ -438,7 +438,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:57.828320",
+      "generated_at": "2026-12-31T01:17:52.546328",
       "mode": "paper",
       "ticker": "XLV",
       "sleeve": "core",
@@ -496,7 +496,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:50:59.743795",
+      "generated_at": "2026-12-31T01:17:53.452661",
       "mode": "paper",
       "ticker": "NVDA",
       "sleeve": "core",
@@ -509,7 +509,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 36.25,
-        "value": 58.88,
+        "value": 59.48,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -554,7 +554,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:00.946034",
+      "generated_at": "2026-12-31T01:17:54.350594",
       "mode": "paper",
       "ticker": "TSM",
       "sleeve": "core",
@@ -567,7 +567,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 44.47,
-        "value": 64.59,
+        "value": 64.61,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -610,7 +610,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:01.736830",
+      "generated_at": "2026-12-31T01:17:55.324826",
       "mode": "paper",
       "ticker": "AVGO",
       "sleeve": "core",
@@ -623,7 +623,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 84.67,
-        "value": 9.94,
+        "value": 10.16,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -669,7 +669,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:02.740615",
+      "generated_at": "2026-12-31T01:17:56.150900",
       "mode": "paper",
       "ticker": "QCOM",
       "sleeve": "core",
@@ -682,7 +682,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 40.0,
-        "value": 54.9,
+        "value": 55.38,
         "quality": 60.92,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -727,7 +727,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:03.619198",
+      "generated_at": "2026-12-31T01:17:57.116435",
       "mode": "paper",
       "ticker": "AMGN",
       "sleeve": "core",
@@ -740,7 +740,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 75.05,
-        "value": 37.7,
+        "value": 37.9,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -786,7 +786,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:04.460440",
+      "generated_at": "2026-12-31T01:17:58.002498",
       "mode": "paper",
       "ticker": "CVX",
       "sleeve": "core",
@@ -799,7 +799,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 95.1,
-        "value": 67.36,
+        "value": 67.45,
         "quality": 53.5,
         "sentiment": 50.0,
         "regime": "neutral",
@@ -843,7 +843,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:05.240332",
+      "generated_at": "2026-12-31T01:17:58.761413",
       "mode": "paper",
       "ticker": "NOK",
       "sleeve": "core",
@@ -900,7 +900,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:06.039618",
+      "generated_at": "2026-12-31T01:17:59.575629",
       "mode": "paper",
       "ticker": "ASTS",
       "sleeve": "core",
@@ -957,7 +957,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2026-12-30T23:51:06.806023",
+      "generated_at": "2026-12-31T01:18:00.311301",
       "mode": "paper",
       "ticker": "COIN",
       "sleeve": "core",
@@ -970,7 +970,7 @@
       "risk_pct": null,
       "pillar_breakdown": {
         "trend_momentum": 30.0,
-        "value": 0.0,
+        "value": 0.01,
         "quality": 66.67,
         "sentiment": 50.0,
         "regime": "neutral",
