@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2027-01-01T01:38:01.457734",
+  "last_updated": "2027-01-01T20:49:43.564537",
   "mode": "paper",
   "action_required": true,
   "benchmark": {
@@ -99,7 +99,7 @@
   "alerts": [
     {
       "schema_version": "1.0",
-      "generated_at": "2027-01-01T01:38:01.457452Z",
+      "generated_at": "2027-01-01T20:49:43.564393Z",
       "mode": "paper",
       "ticker": "TSM",
       "sleeve": "swing",
@@ -160,7 +160,7 @@
     },
     {
       "schema_version": "1.0",
-      "generated_at": "2027-01-01T01:38:01.457452Z",
+      "generated_at": "2027-01-01T20:49:43.564393Z",
       "mode": "paper",
       "ticker": "NVDA",
       "sleeve": "core",
